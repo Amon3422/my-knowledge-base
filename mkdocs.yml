@@ -1,0 +1,19 @@
+site_name: My Security & DevOps Journey
+theme:
+  name: material
+  palette:
+    scheme: slate 
+    primary: indigo
+    accent: deep purple
+
+nav:
+  - Home: index.md
+  - Cisco Networking:
+    - CCNA Lab 1: cisco_networking/ccna-lab1.md
+  - DevOps:
+    - Project 1: devops/project1.md
+  - Web App Security (PortSwigger):
+    - SQL Injection:
+      - Lab 1: portswigger/SQL_Injection/lab1.md
+  - Python:
+    - New Code: python/newcode.md
